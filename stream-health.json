@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-11-28T10:35:07+00:00",
+ "checked_at": "2026-11-29T10:36:20+00:00",
  "summary": {
   "ok": 295,
-  "warn": 28,
-  "dead": 18
+  "warn": 26,
+  "dead": 20
  },
  "stations": [
   {
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "KEXP",
@@ -450,7 +450,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 22
+   "checks_dead": 23
   },
   {
    "name": "Ibero 909",
@@ -548,7 +548,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 16
+   "checks_dead": 17
   },
   {
    "name": "Radio Siete",
@@ -571,10 +571,8 @@
    "country": "Bolivia",
    "url": "https://s2.myradiostream.com/5038/listen.mp3",
    "source": "station",
-   "status": "dead",
-   "detail": "access refused (401)",
-   "dead_since": "2026-11-27T10:59:09+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Filarmonía",
@@ -728,7 +726,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-28T10:35:07+00:00",
-   "checks_dead": 1
+   "checks_dead": 2
   },
   {
    "name": "Radio Santa Cruz",
@@ -738,7 +736,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-25T11:26:40+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "Nebaj Stereo FM",
@@ -849,16 +847,20 @@
    "country": "USA",
    "url": "https://radio.mensajito.mx/lumpenradio",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-11-29T10:36:20+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Radio Nopal",
    "country": "Mexico",
    "url": "https://radio.mensajito.mx/nopalA",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-11-29T10:36:20+00:00",
+   "checks_dead": 1
   },
   {
    "name": "KLPM FM",
@@ -932,7 +934,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "Calotropis",
@@ -958,7 +960,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-26T11:00:40+00:00",
-   "checks_dead": 3
+   "checks_dead": 4
   },
   {
    "name": "Black Rhino Radio",
@@ -1048,7 +1050,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-27T10:59:09+00:00",
-   "checks_dead": 2
+   "checks_dead": 3
   },
   {
    "name": "Radio 28",
@@ -1274,7 +1276,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "Radio Kledu",
@@ -1457,8 +1459,8 @@
    "country": "Uzbekistan",
    "url": "https://fm101.uz:9943/fm101_low.aac",
    "source": "station",
-   "status": "warn",
-   "detail": "plays, but its security certificate is broken or outdated — may fail on the website"
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Vaticana Italia",
@@ -1609,8 +1611,10 @@
    "country": "Kiribati",
    "url": "https://streamer5.rightclickitservices.com:19790/stream",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "server no longer exists",
+   "dead_since": "2026-11-29T10:36:20+00:00",
+   "checks_dead": 1
   },
   {
    "name": "VON Radio",
@@ -1660,7 +1664,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "UpBeat Radio",
@@ -1691,8 +1695,10 @@
    "country": "Slovenia",
    "url": "http://kruljo.radiostudent.si:8000/ehiq",
    "source": "station",
-   "status": "warn",
-   "detail": "plays on the globe; browsers block http:// on the website"
+   "status": "dead",
+   "detail": "server unreachable",
+   "dead_since": "2026-11-29T10:36:20+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Choice FM 93.3",
@@ -2262,7 +2268,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "Radio Nova",
@@ -2432,7 +2438,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 22
+   "checks_dead": 23
   },
   {
    "name": "Ibero 909",
@@ -2522,7 +2528,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 16
+   "checks_dead": 17
   },
   {
    "name": "Radio Siete",
@@ -2545,10 +2551,8 @@
    "country": "Bolivia",
    "url": "https://s2.myradiostream.com/5038/listen.mp3",
    "source": "website",
-   "status": "dead",
-   "detail": "access refused (401)",
-   "dead_since": "2026-11-27T10:59:09+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Filarmonía",
@@ -2710,7 +2714,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-28T10:35:07+00:00",
-   "checks_dead": 1
+   "checks_dead": 2
   },
   {
    "name": "Radio Santa Cruz",
@@ -2720,7 +2724,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-25T11:26:40+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "Nebaj Stereo FM",
