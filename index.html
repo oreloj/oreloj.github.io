@@ -2402,6 +2402,7 @@ function drawGlobe() {
   if (!proj) return;
   proj.rotate([rotation[0], rotation[1], GLOBE_TILT]);
   ctx.clearRect(0, 0, width, height);
+  drawAxis(isNight());                                 // behind the globe
   const t = globeTheme();
   ctx.beginPath(); path({type:'Sphere'});
   ctx.fillStyle = t.ocean; ctx.fill();
@@ -2424,7 +2425,6 @@ function drawGlobe() {
     ctx.beginPath(); path(world);
     ctx.strokeStyle = t.border; ctx.lineWidth = t.borderW; ctx.stroke();
   }
-  drawAxis(isNight());
   // Station markers: little tilted dice pips (see drawPip). States drawn last
   // so they sit on top in crowded areas.
   const night = isNight();
@@ -2447,28 +2447,24 @@ function drawGlobe() {
   }
 }
 
-// ── Axis: two faint grey strokes beyond the poles + tiny N / S ─────────────
-// Kept almost invisible on purpose. Direction = centre → projected north pole
-// (orthographic, so it's right whether the pole faces us or not).
+// ── Axis: one faint grey dashed line through the poles ─────────────────────
+// Runs off both edges of the screen and is drawn behind the globe, so it looks
+// like it goes straight through. Kept almost invisible on purpose. Direction =
+// centre → projected north pole (orthographic, so it's right either way round).
 function drawAxis(night) {
   const r = proj.scale(), [cx, cy] = proj.translate();
   const np = d3.geoOrthographic().scale(r).translate([cx, cy]).rotate(proj.rotate()).clipAngle(180)([0, 90]);
   let ux = np[0] - cx, uy = np[1] - cy; const L = Math.hypot(ux, uy);
   if (L < 1) return;                                   // looking straight down the axis
   ux /= L; uy /= L;
-  const col = night ? 'rgba(255,255,255,0.12)' : 'rgba(22,33,43,0.15)';
-  const gap = 6, len = Math.max(16, Math.min(34, r * 0.11)), lab = gap + len + 9;
+  const far = Math.hypot(width, height) + r;           // well past every edge
   ctx.save();
-  ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.lineCap = 'round';
-  [1, -1].forEach(k => {
-    ctx.beginPath();
-    ctx.moveTo(cx + k * ux * (r + gap), cy + k * uy * (r + gap));
-    ctx.lineTo(cx + k * ux * (r + gap + len), cy + k * uy * (r + gap + len));
-    ctx.stroke();
-  });
-  ctx.fillStyle = col; ctx.font = "12px Chewy, sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.fillText('N', cx + ux * (r + lab), cy + uy * (r + lab));
-  ctx.fillText('S', cx - ux * (r + lab), cy - uy * (r + lab));
+  ctx.strokeStyle = night ? 'rgba(255,255,255,0.12)' : 'rgba(22,33,43,0.15)';
+  ctx.lineWidth = 1; ctx.setLineDash([6, 6]);
+  ctx.beginPath();
+  ctx.moveTo(cx - ux * far, cy - uy * far);
+  ctx.lineTo(cx + ux * far, cy + uy * far);
+  ctx.stroke();
   ctx.restore();
 }
 
