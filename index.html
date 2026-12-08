@@ -61,6 +61,7 @@ if (orelojSun.mode() === 'night') document.documentElement.classList.add('night'
   --b-green: #8cc75a;
   --card: #fbfaf7;
   --card-act: #f8e7a1;
+  --grid-dot: rgba(22,33,43,0.075);
   --off: #cbc5b8;
   --accent: #16212b;
   --red: #d42b2b;
@@ -83,6 +84,7 @@ if (orelojSun.mode() === 'night') document.documentElement.classList.add('night'
   --outline: #3a4f66;
   --card: #142334;
   --card-act: #3a3418;
+  --grid-dot: rgba(255,255,255,0.05);
   --off: #3a4f66;
   --accent: #e8eef4;
   --red-dim: rgba(212,43,43,0.18);
@@ -321,7 +323,12 @@ body {
 .edit-icon { font-size: 11px; }
 
 /* ── Globe ── */
-#globe-wrap { flex: 1; position: relative; overflow: hidden; background: var(--bg); }
+#globe-wrap {
+  flex: 1; position: relative; overflow: hidden; background-color: var(--bg);
+  /* faint dot grid behind the globe */
+  background-image: radial-gradient(circle, var(--grid-dot) 1px, transparent 1.3px);
+  background-size: 18px 18px; background-position: 9px 9px;
+}
 #globe-canvas { width: 100%; height: 100%; display: block; cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><g transform='rotate(45 16 16)'><path d='M13 3h6v19l-3 7-3-7z' fill='%23ffffff' stroke='%2316212b' stroke-width='1.3' stroke-linejoin='round'/><rect x='14.6' y='6' width='2.8' height='9' rx='1' fill='%238a949e'/><path d='M14.3 24.5h3.4L16 29z' fill='%2316212b'/></g></svg>") 7 25, pointer; }
 #globe-canvas:active { cursor: grabbing; }
 
@@ -2183,6 +2190,7 @@ const canvas = document.getElementById('globe-canvas');
 const ctx = canvas.getContext('2d');
 let width, height, proj, path, world;
 let rotation = [-10, -45];
+const GLOBE_TILT = 20;   // degrees the globe leans (screen roll); dragging still spins it round its own axis
 let isDragging = false, dragStart = null, rotStart = null;
 let openStation = null, openIdx = null;
 let animFrame = null;
@@ -2247,7 +2255,7 @@ function resize() {
     .scale(r)
     .translate([width/2, height/2])
     .clipAngle(90)
-    .rotate(rotation);
+    .rotate([rotation[0], rotation[1], GLOBE_TILT]);
   path = d3.geoPath(proj, ctx);
 }
 
@@ -2392,7 +2400,7 @@ function drawVolDial() {
 
 function drawGlobe() {
   if (!proj) return;
-  proj.rotate(rotation);
+  proj.rotate([rotation[0], rotation[1], GLOBE_TILT]);
   ctx.clearRect(0, 0, width, height);
   const t = globeTheme();
   ctx.beginPath(); path({type:'Sphere'});
@@ -2416,6 +2424,7 @@ function drawGlobe() {
     ctx.beginPath(); path(world);
     ctx.strokeStyle = t.border; ctx.lineWidth = t.borderW; ctx.stroke();
   }
+  drawAxis(isNight());
   // Station markers: little tilted dice pips (see drawPip). States drawn last
   // so they sit on top in crowded areas.
   const night = isNight();
@@ -2436,6 +2445,31 @@ function drawGlobe() {
     if (pulseAt) { pulse.style.display = 'block'; pulse.style.left = pulseAt.x + 'px'; pulse.style.top = pulseAt.y + 'px'; pulse.style.setProperty('--tilt', pulseAt.tilt + 'deg'); }
     else pulse.style.display = 'none';
   }
+}
+
+// ── Axis: two faint grey strokes beyond the poles + tiny N / S ─────────────
+// Kept almost invisible on purpose. Direction = centre → projected north pole
+// (orthographic, so it's right whether the pole faces us or not).
+function drawAxis(night) {
+  const r = proj.scale(), [cx, cy] = proj.translate();
+  const np = d3.geoOrthographic().scale(r).translate([cx, cy]).rotate(proj.rotate()).clipAngle(180)([0, 90]);
+  let ux = np[0] - cx, uy = np[1] - cy; const L = Math.hypot(ux, uy);
+  if (L < 1) return;                                   // looking straight down the axis
+  ux /= L; uy /= L;
+  const col = night ? 'rgba(255,255,255,0.12)' : 'rgba(22,33,43,0.15)';
+  const gap = 6, len = Math.max(16, Math.min(34, r * 0.11)), lab = gap + len + 9;
+  ctx.save();
+  ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.lineCap = 'round';
+  [1, -1].forEach(k => {
+    ctx.beginPath();
+    ctx.moveTo(cx + k * ux * (r + gap), cy + k * uy * (r + gap));
+    ctx.lineTo(cx + k * ux * (r + gap + len), cy + k * uy * (r + gap + len));
+    ctx.stroke();
+  });
+  ctx.fillStyle = col; ctx.font = "12px Chewy, sans-serif"; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('N', cx + ux * (r + lab), cy + uy * (r + lab));
+  ctx.fillText('S', cx - ux * (r + lab), cy - uy * (r + lab));
+  ctx.restore();
 }
 
 // ── Station marker: a tiny die face ──────────────────────────────────────
