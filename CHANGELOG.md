@@ -27,7 +27,7 @@ Format: [date] — what changed and why.
 - **Slim search + continent chips**: smaller rounded search field. Continent chips (All, ♥, Europe, Africa, Americas, Asia, Oceania — only those with stations) slide out when the mouse is over the search, or via the little globe button on phones; they stay visible while a filter is on (globe button turns yellow). Continent comes from the existing `isoOfStation` + `ISO_TO_CONTINENT`.
 - **Fredoka** self-hosted in `vendor/fonts/` (OFL).
 - **Softer day colours**: warm off-white instead of bright white (`--bg #ebe8e1`, `--surface #f4f2ed`).
-- **Stylus cursor** over the globe (click point = pen tip); grabbing hand while dragging stays.
+- ~~Stylus cursor~~ → **hand cursors over the globe**: open hand over the ocean, pointing hand with little red sound waves over a country or station (click point = fingertip), fist while dragging. Hover check runs at most once per frame.
 - Ocean is now actually painted (the old sphere fill used `clipAngle(180)` and drew nothing — invisible while everything was black).
 - Hard-coded dark colours replaced by theme variables (`--on-text`, `--line`, `--active-bg`, `--shadow`).
 
