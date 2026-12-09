@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-08T13:23:36+00:00",
+ "checked_at": "2026-12-09T15:00:43+00:00",
  "summary": {
   "ok": 303,
-  "warn": 25,
-  "dead": 13
+  "warn": 26,
+  "dead": 12
  },
  "stations": [
   {
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 34
+   "checks_dead": 35
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "server no longer exists",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 14
+   "checks_dead": 15
   },
   {
    "name": "KEXP",
@@ -450,7 +450,7 @@
    "status": "dead",
    "detail": "server unreachable",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 31
+   "checks_dead": 32
   },
   {
    "name": "Ibero 909",
@@ -548,7 +548,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "Radio Siete",
@@ -926,7 +926,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 34
+   "checks_dead": 35
   },
   {
    "name": "Calotropis",
@@ -1264,7 +1264,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 34
+   "checks_dead": 35
   },
   {
    "name": "Radio Kledu",
@@ -1386,7 +1386,7 @@
    "status": "dead",
    "detail": "stream stalls (no audio arriving)",
    "dead_since": "2026-12-08T13:23:36+00:00",
-   "checks_dead": 1
+   "checks_dead": 2
   },
   {
    "name": "Radio Tchad",
@@ -1449,8 +1449,8 @@
    "country": "Uzbekistan",
    "url": "https://fm101.uz:9943/fm101_low.aac",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "warn",
+   "detail": "plays, but its security certificate is broken or outdated — may fail on the website"
   },
   {
    "name": "Radio Vaticana Italia",
@@ -1652,7 +1652,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 34
+   "checks_dead": 35
   },
   {
    "name": "UpBeat Radio",
@@ -1819,10 +1819,8 @@
    "country": "Italy",
    "url": "https://pantano.ovh:8444/pantano",
    "source": "station",
-   "status": "dead",
-   "detail": "not found (404)",
-   "dead_since": "2026-12-01T19:29:46+00:00",
-   "checks_dead": 7
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Fresh Air Radio KFAI",
@@ -2094,9 +2092,9 @@
    "url": "http://91.121.65.189:8000/3",
    "source": "station",
    "status": "dead",
-   "detail": "no answer (timeout)",
+   "detail": "server unreachable",
    "dead_since": "2026-12-03T00:38:39+00:00",
-   "checks_dead": 6
+   "checks_dead": 7
   },
   {
    "name": "Resonance FM",
@@ -2258,7 +2256,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 34
+   "checks_dead": 35
   },
   {
    "name": "Radio Nova",
@@ -2428,7 +2426,7 @@
    "status": "dead",
    "detail": "server unreachable",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 31
+   "checks_dead": 32
   },
   {
    "name": "Ibero 909",
@@ -2518,7 +2516,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 25
+   "checks_dead": 26
   },
   {
    "name": "Radio Siete",
