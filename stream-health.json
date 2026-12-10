@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-09T15:00:43+00:00",
+ "checked_at": "2026-12-10T16:57:27+00:00",
  "summary": {
-  "ok": 303,
-  "warn": 26,
-  "dead": 12
+  "ok": 299,
+  "warn": 25,
+  "dead": 17
  },
  "stations": [
   {
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 35
+   "checks_dead": 36
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "server no longer exists",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 15
+   "checks_dead": 16
   },
   {
    "name": "KEXP",
@@ -450,7 +450,7 @@
    "status": "dead",
    "detail": "server unreachable",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 32
+   "checks_dead": 33
   },
   {
    "name": "Ibero 909",
@@ -548,15 +548,17 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 26
+   "checks_dead": 27
   },
   {
    "name": "Radio Siete",
    "country": "Paraguay",
    "url": "https://rss1.siete.com.py:9433/stream",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-10T16:57:27+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Radio Deseo",
@@ -595,8 +597,10 @@
    "country": "Colombia",
    "url": "https://estructuraweb.com.co:9207/live",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-10T16:57:27+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Javeriana Estéreo 91,9",
@@ -926,7 +930,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 35
+   "checks_dead": 36
   },
   {
    "name": "Calotropis",
@@ -949,8 +953,10 @@
    "country": "Norway",
    "url": "https://stream.radiorakel.no/fm993.mp3",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "no answer (timeout)",
+   "dead_since": "2026-12-10T16:57:27+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Black Rhino Radio",
@@ -1264,7 +1270,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 35
+   "checks_dead": 36
   },
   {
    "name": "Radio Kledu",
@@ -1386,7 +1392,7 @@
    "status": "dead",
    "detail": "stream stalls (no audio arriving)",
    "dead_since": "2026-12-08T13:23:36+00:00",
-   "checks_dead": 2
+   "checks_dead": 3
   },
   {
    "name": "Radio Tchad",
@@ -1449,8 +1455,8 @@
    "country": "Uzbekistan",
    "url": "https://fm101.uz:9943/fm101_low.aac",
    "source": "station",
-   "status": "warn",
-   "detail": "plays, but its security certificate is broken or outdated — may fail on the website"
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Vaticana Italia",
@@ -1652,7 +1658,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 35
+   "checks_dead": 36
   },
   {
    "name": "UpBeat Radio",
@@ -2092,9 +2098,9 @@
    "url": "http://91.121.65.189:8000/3",
    "source": "station",
    "status": "dead",
-   "detail": "server unreachable",
+   "detail": "no answer (timeout)",
    "dead_since": "2026-12-03T00:38:39+00:00",
-   "checks_dead": 7
+   "checks_dead": 8
   },
   {
    "name": "Resonance FM",
@@ -2256,7 +2262,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 35
+   "checks_dead": 36
   },
   {
    "name": "Radio Nova",
@@ -2426,7 +2432,7 @@
    "status": "dead",
    "detail": "server unreachable",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 32
+   "checks_dead": 33
   },
   {
    "name": "Ibero 909",
@@ -2516,15 +2522,17 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 26
+   "checks_dead": 27
   },
   {
    "name": "Radio Siete",
    "country": "Paraguay",
    "url": "https://rss1.siete.com.py:9433/stream",
    "source": "website",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-10T16:57:27+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Radio Deseo",
@@ -2563,8 +2571,10 @@
    "country": "Colombia",
    "url": "https://estructuraweb.com.co:9207/live",
    "source": "website",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-10T16:57:27+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Javeriana Estéreo 91,9",
