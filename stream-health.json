@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-15T21:48:02+00:00",
+ "checked_at": "2026-12-16T13:33:33+00:00",
  "summary": {
-  "ok": 302,
+  "ok": 299,
   "warn": 25,
-  "dead": 14
+  "dead": 17
  },
  "stations": [
   {
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 41
+   "checks_dead": 42
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "server no longer exists",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 21
+   "checks_dead": 22
   },
   {
    "name": "KEXP",
@@ -450,7 +450,7 @@
    "status": "dead",
    "detail": "server unreachable",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 38
+   "checks_dead": 39
   },
   {
    "name": "Ibero 909",
@@ -548,7 +548,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 32
+   "checks_dead": 33
   },
   {
    "name": "Radio Siete",
@@ -598,7 +598,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-15T21:48:02+00:00",
-   "checks_dead": 1
+   "checks_dead": 2
   },
   {
    "name": "Javeriana Estéreo 91,9",
@@ -645,8 +645,10 @@
    "country": "Panama",
    "url": "https://cast1.my-control-panel.com/proxy/voxlarad/stream",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "no answer (timeout)",
+   "dead_since": "2026-12-16T13:33:33+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Osa Radio Online",
@@ -928,7 +930,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 41
+   "checks_dead": 42
   },
   {
    "name": "Calotropis",
@@ -951,10 +953,8 @@
    "country": "Norway",
    "url": "https://stream.radiorakel.no/fm993.mp3",
    "source": "station",
-   "status": "dead",
-   "detail": "no answer (timeout)",
-   "dead_since": "2026-12-14T17:37:49+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Black Rhino Radio",
@@ -1058,7 +1058,7 @@
    "url": "https://icecast.teveo.cu/dXhtHs4P",
    "source": "station",
    "status": "ok",
-   "detail": "audio"
+   "detail": "audio (old SHOUTcast server)"
   },
   {
    "name": "Vibz FM",
@@ -1268,7 +1268,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 41
+   "checks_dead": 42
   },
   {
    "name": "Radio Kledu",
@@ -1347,8 +1347,10 @@
    "country": "Oman",
    "url": "https://listen-halafm.sharp-stream.com/halafmlow.mp3",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-16T13:33:33+00:00",
+   "checks_dead": 1
   },
   {
    "name": "FM 101 Sargodha",
@@ -1387,8 +1389,10 @@
    "country": "South Sudan",
    "url": "https://us5new.listen2myradio.com:2199/listen.php?port=8106&type=ice&mount=live",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "stream stalls (no audio arriving)",
+   "dead_since": "2026-12-16T13:33:33+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Radio Tchad",
@@ -1654,7 +1658,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 41
+   "checks_dead": 42
   },
   {
    "name": "UpBeat Radio",
@@ -2096,7 +2100,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-12-03T00:38:39+00:00",
-   "checks_dead": 13
+   "checks_dead": 14
   },
   {
    "name": "Resonance FM",
@@ -2256,9 +2260,9 @@
    "url": "https://cast1.my-control-panel.com/proxy/geethan3/stream",
    "source": "station",
    "status": "dead",
-   "detail": "not found (404)",
+   "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 41
+   "checks_dead": 42
   },
   {
    "name": "Radio Nova",
@@ -2428,7 +2432,7 @@
    "status": "dead",
    "detail": "server unreachable",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 38
+   "checks_dead": 39
   },
   {
    "name": "Ibero 909",
@@ -2518,7 +2522,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 32
+   "checks_dead": 33
   },
   {
    "name": "Radio Siete",
@@ -2568,7 +2572,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-15T21:48:02+00:00",
-   "checks_dead": 1
+   "checks_dead": 2
   },
   {
    "name": "Javeriana Estéreo 91,9",
@@ -2615,8 +2619,10 @@
    "country": "Panama",
    "url": "https://cast1.my-control-panel.com/proxy/voxlarad/stream",
    "source": "website",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "no answer (timeout)",
+   "dead_since": "2026-12-16T13:33:33+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Osa Radio Online",
@@ -2744,7 +2750,7 @@
    "url": "https://icecast.teveo.cu/dXhtHs4P",
    "source": "website",
    "status": "ok",
-   "detail": "audio"
+   "detail": "audio (old SHOUTcast server)"
   },
   {
    "name": "Alter Radio",
