@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-21T09:05:21+00:00",
+ "checked_at": "2026-12-22T09:05:34+00:00",
  "summary": {
-  "ok": 291,
+  "ok": 297,
   "warn": 25,
-  "dead": 25
+  "dead": 19
  },
  "stations": [
   {
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 47
+   "checks_dead": 48
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "server no longer exists",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 27
+   "checks_dead": 28
   },
   {
    "name": "KEXP",
@@ -378,7 +378,7 @@
    "status": "dead",
    "detail": "server error (502)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "Dublab",
@@ -452,7 +452,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 44
+   "checks_dead": 45
   },
   {
    "name": "Ibero 909",
@@ -550,7 +550,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 38
+   "checks_dead": 39
   },
   {
    "name": "Radio Siete",
@@ -576,7 +576,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "Radio Filarmonía",
@@ -599,10 +599,8 @@
    "country": "Colombia",
    "url": "https://estructuraweb.com.co:9207/live",
    "source": "station",
-   "status": "dead",
-   "detail": "not found (404)",
-   "dead_since": "2026-12-21T09:05:21+00:00",
-   "checks_dead": 1
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Javeriana Estéreo 91,9",
@@ -729,10 +727,8 @@
    "country": "El Salvador",
    "url": "https://stream.codigosur.org/arpas.mp3",
    "source": "station",
-   "status": "dead",
-   "detail": "not found (404)",
-   "dead_since": "2026-12-20T08:19:42+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Santa Cruz",
@@ -742,7 +738,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "Nebaj Stereo FM",
@@ -773,10 +769,8 @@
    "country": "Haiti",
    "url": "https://stream.zeno.fm/s096v26gfrruv",
    "source": "station",
-   "status": "dead",
-   "detail": "server error (503)",
-   "dead_since": "2026-12-20T08:19:42+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Seybo",
@@ -938,7 +932,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 47
+   "checks_dead": 48
   },
   {
    "name": "Calotropis",
@@ -964,7 +958,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "Black Rhino Radio",
@@ -1278,7 +1272,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 47
+   "checks_dead": 48
   },
   {
    "name": "Radio Kledu",
@@ -1400,7 +1394,7 @@
    "status": "dead",
    "detail": "stream stalls (no audio arriving)",
    "dead_since": "2026-12-20T08:19:42+00:00",
-   "checks_dead": 2
+   "checks_dead": 3
   },
   {
    "name": "Radio Tchad",
@@ -1666,7 +1660,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 47
+   "checks_dead": 48
   },
   {
    "name": "UpBeat Radio",
@@ -2108,7 +2102,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-12-03T00:38:39+00:00",
-   "checks_dead": 19
+   "checks_dead": 20
   },
   {
    "name": "Resonance FM",
@@ -2270,7 +2264,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 47
+   "checks_dead": 48
   },
   {
    "name": "Radio Nova",
@@ -2416,7 +2410,7 @@
    "status": "dead",
    "detail": "server error (502)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "SOMA FM",
@@ -2442,7 +2436,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 44
+   "checks_dead": 45
   },
   {
    "name": "Ibero 909",
@@ -2532,7 +2526,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 38
+   "checks_dead": 39
   },
   {
    "name": "Radio Siete",
@@ -2558,7 +2552,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "Radio Filarmonía",
@@ -2581,10 +2575,8 @@
    "country": "Colombia",
    "url": "https://estructuraweb.com.co:9207/live",
    "source": "website",
-   "status": "dead",
-   "detail": "not found (404)",
-   "dead_since": "2026-12-21T09:05:21+00:00",
-   "checks_dead": 1
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Javeriana Estéreo 91,9",
@@ -2719,10 +2711,8 @@
    "country": "El Salvador",
    "url": "https://stream.codigosur.org/arpas.mp3",
    "source": "website",
-   "status": "dead",
-   "detail": "not found (404)",
-   "dead_since": "2026-12-20T08:19:42+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Santa Cruz",
@@ -2732,7 +2722,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "Nebaj Stereo FM",
@@ -2771,10 +2761,8 @@
    "country": "Haiti",
    "url": "https://stream.zeno.fm/s096v26gfrruv",
    "source": "website",
-   "status": "dead",
-   "detail": "server error (503)",
-   "dead_since": "2026-12-20T08:19:42+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Seybo",
