@@ -1,9 +1,9 @@
 {
- "checked_at": "2026-12-22T09:05:34+00:00",
+ "checked_at": "2026-12-23T08:53:04+00:00",
  "summary": {
-  "ok": 297,
+  "ok": 298,
   "warn": 25,
-  "dead": 19
+  "dead": 18
  },
  "stations": [
   {
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 48
+   "checks_dead": 49
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "server no longer exists",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 28
+   "checks_dead": 29
   },
   {
    "name": "KEXP",
@@ -378,7 +378,7 @@
    "status": "dead",
    "detail": "server error (502)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "Dublab",
@@ -452,7 +452,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 45
+   "checks_dead": 46
   },
   {
    "name": "Ibero 909",
@@ -550,7 +550,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 39
+   "checks_dead": 40
   },
   {
    "name": "Radio Siete",
@@ -576,7 +576,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 6
+   "checks_dead": 7
   },
   {
    "name": "Radio Filarmonía",
@@ -738,7 +738,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 6
+   "checks_dead": 7
   },
   {
    "name": "Nebaj Stereo FM",
@@ -932,7 +932,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 48
+   "checks_dead": 49
   },
   {
    "name": "Calotropis",
@@ -958,7 +958,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "Black Rhino Radio",
@@ -1272,7 +1272,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 48
+   "checks_dead": 49
   },
   {
    "name": "Radio Kledu",
@@ -1391,10 +1391,8 @@
    "country": "South Sudan",
    "url": "https://us5new.listen2myradio.com:2199/listen.php?port=8106&type=ice&mount=live",
    "source": "station",
-   "status": "dead",
-   "detail": "stream stalls (no audio arriving)",
-   "dead_since": "2026-12-20T08:19:42+00:00",
-   "checks_dead": 3
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Radio Tchad",
@@ -1660,7 +1658,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 48
+   "checks_dead": 49
   },
   {
    "name": "UpBeat Radio",
@@ -2102,7 +2100,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-12-03T00:38:39+00:00",
-   "checks_dead": 20
+   "checks_dead": 21
   },
   {
    "name": "Resonance FM",
@@ -2264,7 +2262,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 48
+   "checks_dead": 49
   },
   {
    "name": "Radio Nova",
@@ -2410,7 +2408,7 @@
    "status": "dead",
    "detail": "server error (502)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 5
+   "checks_dead": 6
   },
   {
    "name": "SOMA FM",
@@ -2436,7 +2434,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 45
+   "checks_dead": 46
   },
   {
    "name": "Ibero 909",
@@ -2526,7 +2524,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 39
+   "checks_dead": 40
   },
   {
    "name": "Radio Siete",
@@ -2552,7 +2550,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 6
+   "checks_dead": 7
   },
   {
    "name": "Radio Filarmonía",
@@ -2722,7 +2720,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 6
+   "checks_dead": 7
   },
   {
    "name": "Nebaj Stereo FM",
