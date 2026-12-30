@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-29T09:43:22+00:00",
+ "checked_at": "2026-12-30T09:28:47+00:00",
  "summary": {
   "ok": 295,
   "warn": 26,
@@ -350,7 +350,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 55
+   "checks_dead": 56
   },
   {
    "name": "RNZ Concert",
@@ -368,7 +368,7 @@
    "status": "dead",
    "detail": "server no longer exists",
    "dead_since": "2026-11-24T12:36:51+00:00",
-   "checks_dead": 35
+   "checks_dead": 36
   },
   {
    "name": "KEXP",
@@ -378,7 +378,7 @@
    "status": "dead",
    "detail": "server error (502)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 12
+   "checks_dead": 13
   },
   {
    "name": "Dublab",
@@ -452,7 +452,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 52
+   "checks_dead": 53
   },
   {
    "name": "Ibero 909",
@@ -550,7 +550,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 46
+   "checks_dead": 47
   },
   {
    "name": "Radio Siete",
@@ -576,7 +576,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-12-26T08:46:10+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "Radio Filarmonía",
@@ -727,8 +727,10 @@
    "country": "El Salvador",
    "url": "https://stream.codigosur.org/arpas.mp3",
    "source": "station",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-30T09:28:47+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Radio Santa Cruz",
@@ -738,7 +740,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 13
+   "checks_dead": 14
   },
   {
    "name": "Nebaj Stereo FM",
@@ -932,7 +934,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 55
+   "checks_dead": 56
   },
   {
    "name": "Calotropis",
@@ -955,10 +957,8 @@
    "country": "Norway",
    "url": "https://stream.radiorakel.no/fm993.mp3",
    "source": "station",
-   "status": "dead",
-   "detail": "no answer (timeout)",
-   "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 12
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "Black Rhino Radio",
@@ -1272,7 +1272,7 @@
    "status": "dead",
    "detail": "access refused (403)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 55
+   "checks_dead": 56
   },
   {
    "name": "Radio Kledu",
@@ -1607,10 +1607,8 @@
    "country": "Kiribati",
    "url": "https://streamer5.rightclickitservices.com:19790/stream",
    "source": "station",
-   "status": "dead",
-   "detail": "no answer (timeout)",
-   "dead_since": "2026-12-28T09:56:10+00:00",
-   "checks_dead": 2
+   "status": "ok",
+   "detail": "audio"
   },
   {
    "name": "VON Radio",
@@ -1660,7 +1658,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 55
+   "checks_dead": 56
   },
   {
    "name": "UpBeat Radio",
@@ -2102,7 +2100,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-12-03T00:38:39+00:00",
-   "checks_dead": 27
+   "checks_dead": 28
   },
   {
    "name": "Resonance FM",
@@ -2232,7 +2230,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-29T09:43:22+00:00",
-   "checks_dead": 1
+   "checks_dead": 2
   },
   {
    "name": "RadioActive.FM | 88.6FM",
@@ -2266,7 +2264,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-04T19:51:10+00:00",
-   "checks_dead": 55
+   "checks_dead": 56
   },
   {
    "name": "Radio Nova",
@@ -2412,7 +2410,7 @@
    "status": "dead",
    "detail": "server error (502)",
    "dead_since": "2026-12-18T08:25:52+00:00",
-   "checks_dead": 12
+   "checks_dead": 13
   },
   {
    "name": "SOMA FM",
@@ -2438,7 +2436,7 @@
    "status": "dead",
    "detail": "no answer (timeout)",
    "dead_since": "2026-11-07T08:54:04+00:00",
-   "checks_dead": 52
+   "checks_dead": 53
   },
   {
    "name": "Ibero 909",
@@ -2528,7 +2526,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-11-13T09:40:29+00:00",
-   "checks_dead": 46
+   "checks_dead": 47
   },
   {
    "name": "Radio Siete",
@@ -2554,7 +2552,7 @@
    "status": "dead",
    "detail": "access refused (401)",
    "dead_since": "2026-12-26T08:46:10+00:00",
-   "checks_dead": 4
+   "checks_dead": 5
   },
   {
    "name": "Radio Filarmonía",
@@ -2713,8 +2711,10 @@
    "country": "El Salvador",
    "url": "https://stream.codigosur.org/arpas.mp3",
    "source": "website",
-   "status": "ok",
-   "detail": "audio"
+   "status": "dead",
+   "detail": "not found (404)",
+   "dead_since": "2026-12-30T09:28:47+00:00",
+   "checks_dead": 1
   },
   {
    "name": "Radio Santa Cruz",
@@ -2724,7 +2724,7 @@
    "status": "dead",
    "detail": "not found (404)",
    "dead_since": "2026-12-17T08:33:22+00:00",
-   "checks_dead": 13
+   "checks_dead": 14
   },
   {
    "name": "Nebaj Stereo FM",
